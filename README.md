@@ -26,7 +26,15 @@ npm install
 2. **Generate and Commit:**
    Run the following command:
    ```bash
-   npm run build
+   npm start
+   ```
+   *(Or you can use `npm run resume:start`)*
+
+   To make it even easier, you can link the command globally so you only have to type `resume`:
+   ```bash
+   npm link
+   # Now you can just run this anywhere in your terminal:
+   resume
    ```
 
    The script will prompt you:

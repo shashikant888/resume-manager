@@ -1,17 +1,22 @@
 {
-  "name": "resume-manager",
-  "version": "1.0.0",
-  "description": "A node application to track and build resume into PDF and DOCX",
-  "main": "convert.js",
-  "scripts": {
-    "build": "node convert.js"
-  },
-  "type": "module",
-  "dependencies": {
-    "date-fns": "^4.1.0",
-    "html-to-docx": "^1.8.0",
-    "inquirer": "^13.2.5",
-    "marked": "^17.0.3",
-    "md-to-pdf": "^5.2.5"
-  }
+    "name": "resume-manager",
+    "version": "1.0.0",
+    "description": "A node application to track and build resume into PDF and DOCX",
+    "main": "convert.js",
+    "bin": {
+        "resume": "./convert.js"
+    },
+    "scripts": {
+        "start": "node convert.js",
+        "resume:start": "node convert.js",
+        "build": "node convert.js"
+    },
+    "type": "module",
+    "dependencies": {
+        "date-fns": "^4.1.0",
+        "html-to-docx": "^1.8.0",
+        "inquirer": "^13.2.5",
+        "marked": "^17.0.3",
+        "md-to-pdf": "^5.2.5"
+    }
 }

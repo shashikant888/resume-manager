@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import inquirer from 'inquirer';
 import fs from 'fs';
 import path from 'path';
@@ -76,15 +77,15 @@ async function convertToDocx(markdownContent, outputPath) {
 
 async function runExport() {
     console.log('📄 Resume Output Generator');
-    
+
     // Check if resume.md exists
     if (!fs.existsSync(resumePath)) {
         console.error("❌ `resume.md` not found! Please create it or use the template provided.");
         return;
     }
-    
+
     const defaultName = `resume-${format(new Date(), 'yyyy-MM-dd-HH-mm-ss')}`;
-    
+
     const answers = await inquirer.prompt([
         {
             type: 'input',
@@ -93,10 +94,14 @@ async function runExport() {
             default: defaultName
         },
         {
-            type: 'list',
+            type: 'rawlist',
             name: 'format',
             message: 'Which format(s) do you want to generate?',
-            choices: ['PDF only', 'DOCX only', 'Both PDF and DOCX']
+            choices: [
+                { name: 'PDF only', value: '1' },
+                { name: 'DOCX only', value: '2' },
+                { name: 'Both PDF and DOCX', value: '3' }
+            ]
         },
         {
             type: 'confirm',
@@ -116,12 +121,12 @@ async function runExport() {
 
     const mdContent = fs.readFileSync(resumePath, 'utf8');
 
-    if (answers.format === 'PDF only' || answers.format === 'Both PDF and DOCX') {
+    if (['1', '3'].includes(answers.format)) {
         const pdfFile = path.join(exportsDir, `${answers.filename}.pdf`);
         await convertToPdf(mdContent, pdfFile);
     }
 
-    if (answers.format === 'DOCX only' || answers.format === 'Both PDF and DOCX') {
+    if (['2', '3'].includes(answers.format)) {
         const docxFile = path.join(exportsDir, `${answers.filename}.docx`);
         await convertToDocx(mdContent, docxFile);
     }
