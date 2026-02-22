@@ -96,7 +96,7 @@ async function runExport() {
         {
             type: 'rawlist',
             name: 'format',
-            message: 'Which format(s) do you want to generate?',
+            message: 'Which format(s) do you want to generate (use arrow keys and press Enter)?',
             choices: [
                 { name: 'PDF only', value: '1' },
                 { name: 'DOCX only', value: '2' },

@@ -8,6 +8,9 @@ A simple Node.js project to track and generate your resume into PDF and DOCX for
 - Set custom names for exported files (or default to current timestamp).
 - Automatically commit changes to track your resume updates over time.
 
+## Documentation
+For a deep dive into how this script works and the libraries it uses, see the [Architecture Guide](ARCHITECTURE.md).
+
 ## Prerequisites
 - Node.js (v14 or newer recommended)
 - Git (for tracking changes)
