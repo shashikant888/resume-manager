@@ -1,8 +1,8 @@
 # SHASHIKANT VISHWAKARMA
 Backend Engineer | Node.js | Distributed Systems  
 Noida, India  
-shashi@gmail.com | +91 9999999999  
-LinkedIn: https://www.linkedin.com/in/...
+shashi@email.com | +91 9999999999  
+LinkedIn: https://www.linkedin.com/in/shashikantvishwakarma404
 
 ---
 
