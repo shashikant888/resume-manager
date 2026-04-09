@@ -1,5 +1,7 @@
 # Resume Manager
 
+[📄 View my latest Resume (PDF)](exports/shashi_resume.pdf)
+
 A simple Node.js project to track and generate your resume into PDF and DOCX formats. It tracks changes using Git so you can manage version history easily.
 
 ## Features
@@ -10,7 +12,6 @@ A simple Node.js project to track and generate your resume into PDF and DOCX for
 
 ## Documentation
 - [Architecture Guide](ARCHITECTURE.md) - Deep dive into how this script works and the libraries it uses.
-- [TypeScript Migration Guide](TYPESCRIPT_GUIDE.md) - Explanation of how this project was migrated to TypeScript and why `tsconfig.json`, `dist/`, and `types.d.ts` are required.
 
 ## Prerequisites
 - Node.js (v14 or newer recommended)
