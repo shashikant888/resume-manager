@@ -1,8 +1,3 @@
-/* ──────────────────────────────────────────────────────
-   Resume PDF Stylesheet  |  Shashikant Vishwakarma
-   Elegant · Minimal · Professional
-   ────────────────────────────────────────────────────── */
-
 /* ── Page Setup ─────────────────────────────────────── */
 @page {
     size: A4;
@@ -42,7 +37,7 @@ h1 {
 }
 
 /* Contact / sub-header line right under the name */
-h1 + p {
+h1+p {
     font-size: 9pt;
     color: #444444;
     text-align: center;
@@ -72,7 +67,7 @@ h3 {
     margin: 6pt 0 0 0;
 }
 
-/* ── Company / degree / H4 ──────────────────────────── */
+/* ── Company / Subtitle / H4 ──────────────────────────── */
 h4 {
     font-size: 9.5pt;
     font-weight: 400;
@@ -121,25 +116,47 @@ strong {
     color: #111111;
 }
 
-/* ── Emphasis / Italic (used for date lines) ────────── */
+/* ── Emphasis / Italic (date lines, company sub-lines) ── */
 em {
     font-style: italic;
     color: #555555;
     font-size: 9pt;
 }
 
-/* ── Links ──────────────────────────────────────────── */
+/* ── Links — NO underline anywhere ─────────────────── */
 a {
     color: #111111;
-    text-decoration: underline;
+    text-decoration: none;
+}
+
+/* Small superscript-style link label used after project headings */
+h3 a,
+p a,
+em a,
+li a {
+    text-decoration: none;
+    color: inherit;
 }
 
 /* ── Print Optimisation ─────────────────────────────── */
-h2, h3 {
+h2,
+h3 {
     page-break-after: avoid;
 }
 
-li, p {
+/* Keep list with its preceding heading */
+h3 + p,
+h3 + ul {
+    page-break-before: avoid;
+}
+
+li,
+p {
     orphans: 2;
     widows: 2;
+}
+
+/* Prevent runaway blank last pages */
+body > *:last-child {
+    page-break-after: avoid;
 }
