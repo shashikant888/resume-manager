@@ -1,0 +1,145 @@
+/* ──────────────────────────────────────────────────────
+   Resume PDF Stylesheet  |  Shashikant Vishwakarma
+   Elegant · Minimal · Professional
+   ────────────────────────────────────────────────────── */
+
+/* ── Page Setup ─────────────────────────────────────── */
+@page {
+    size: A4;
+    margin: 14mm 16mm 14mm 16mm;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* ── Base Typography ────────────────────────────────── */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #111111;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Name / H1 ──────────────────────────────────────── */
+h1 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 20pt;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #111111;
+    margin: 0 0 4pt 0;
+    padding: 0;
+    line-height: 1.15;
+    border: none;
+}
+
+/* Contact / sub-header line right under the name */
+h1 + p {
+    font-size: 9pt;
+    color: #444444;
+    text-align: center;
+    margin: 0 0 8pt 0;
+    line-height: 1.6;
+    border: none;
+}
+
+/* ── Section Headings / H2 ──────────────────────────── */
+h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #111111;
+    margin: 10pt 0 0 0;
+    padding-bottom: 2pt;
+    border-bottom: 1px solid #111111;
+}
+
+/* ── Job Title / Project Title / H3 ────────────────── */
+h3 {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #111111;
+    margin: 6pt 0 0 0;
+}
+
+/* ── Company / degree / H4 ──────────────────────────── */
+h4 {
+    font-size: 9.5pt;
+    font-weight: 400;
+    font-style: italic;
+    color: #333333;
+    margin: 1pt 0 1pt 0;
+}
+
+/* ── Horizontal Rules ───────────────────────────────── */
+hr {
+    border: none;
+    border-top: 0.75px solid #cccccc;
+    margin: 6pt 0;
+}
+
+/* ── Paragraphs ─────────────────────────────────────── */
+p {
+    margin: 0 0 4pt 0;
+    color: #111111;
+}
+
+/* ── Bullet Lists ───────────────────────────────────── */
+ul {
+    margin: 2pt 0 4pt 0;
+    padding-left: 16pt;
+}
+
+ul li {
+    margin-bottom: 2pt;
+    color: #111111;
+}
+
+ul li::marker {
+    color: #555555;
+}
+
+/* Nested lists */
+ul ul {
+    margin: 1pt 0 2pt 0;
+    padding-left: 14pt;
+}
+
+/* ── Bold / Strong ──────────────────────────────────── */
+strong {
+    font-weight: 700;
+    color: #111111;
+}
+
+/* ── Emphasis / Italic (used for date lines) ────────── */
+em {
+    font-style: italic;
+    color: #555555;
+    font-size: 9pt;
+}
+
+/* ── Links ──────────────────────────────────────────── */
+a {
+    color: #111111;
+    text-decoration: underline;
+}
+
+/* ── Print Optimisation ─────────────────────────────── */
+h2, h3 {
+    page-break-after: avoid;
+}
+
+li, p {
+    orphans: 2;
+    widows: 2;
+}
