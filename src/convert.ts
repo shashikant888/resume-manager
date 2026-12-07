@@ -33,7 +33,7 @@ async function convertToPdf(markdownContent: string, outputPath: string): Promis
             css: fs.existsSync(cssPath) ? fs.readFileSync(cssPath, 'utf8') : '',
             pdf_options: {
                 format: 'A4',
-                margin: { top: '9mm', right: '12mm', bottom: '9mm', left: '12mm' },
+                margin: { top: '8mm', right: '10.5mm', bottom: '8mm', left: '10.5mm' },
                 printBackground: true,
             },
             launch_options: {

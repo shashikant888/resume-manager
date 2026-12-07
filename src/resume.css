@@ -1,7 +1,7 @@
 /* ── Page Setup ─────────────────────────────────────── */
 @page {
     size: A4;
-    margin: 14mm 16mm 14mm 16mm;
+    margin: 8mm 10.5mm 8mm 10.5mm;
 }
 
 * {
@@ -13,8 +13,8 @@
 /* ── Base Typography ────────────────────────────────── */
 body {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 10pt;
-    line-height: 1.5;
+    font-size: 8.3pt;
+    line-height: 1.2;
     color: #111111;
     background: #ffffff;
     margin: 0;
@@ -24,52 +24,52 @@ body {
 /* ── Name / H1 ──────────────────────────────────────── */
 h1 {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 20pt;
+    font-size: 16pt;
     font-weight: 700;
     text-align: center;
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
     color: #111111;
-    margin: 0 0 4pt 0;
+    margin: 0 0 2pt 0;
     padding: 0;
-    line-height: 1.15;
+    line-height: 1.1;
     border: none;
 }
 
 /* Contact / sub-header line right under the name */
 h1+p {
-    font-size: 9pt;
+    font-size: 8.3pt;
     color: #444444;
     text-align: center;
-    margin: 0 0 8pt 0;
-    line-height: 1.6;
+    margin: 0 0 4pt 0;
+    line-height: 1.3;
     border: none;
 }
 
 /* ── Section Headings / H2 ──────────────────────────── */
 h2 {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 10pt;
+    font-size: 8.8pt;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
+    letter-spacing: 1px;
     color: #111111;
-    margin: 10pt 0 0 0;
-    padding-bottom: 2pt;
+    margin: 4.5pt 0 2pt 0;
+    padding-bottom: 1.5pt;
     border-bottom: 1px solid #111111;
 }
 
 /* ── Job Title / Project Title / H3 ────────────────── */
 h3 {
-    font-size: 10pt;
+    font-size: 8.5pt;
     font-weight: 700;
     color: #111111;
-    margin: 6pt 0 0 0;
+    margin: 3.5pt 0 1pt 0;
 }
 
 /* ── Company / Subtitle / H4 ──────────────────────────── */
 h4 {
-    font-size: 9.5pt;
+    font-size: 8.5pt;
     font-weight: 400;
     font-style: italic;
     color: #333333;
@@ -80,23 +80,23 @@ h4 {
 hr {
     border: none;
     border-top: 0.75px solid #cccccc;
-    margin: 6pt 0;
+    margin: 4pt 0;
 }
 
 /* ── Paragraphs ─────────────────────────────────────── */
 p {
-    margin: 0 0 4pt 0;
+    margin: 0 0 2.5pt 0;
     color: #111111;
 }
 
 /* ── Bullet Lists ───────────────────────────────────── */
 ul {
-    margin: 2pt 0 4pt 0;
-    padding-left: 16pt;
+    margin: 1pt 0 2.5pt 0;
+    padding-left: 13pt;
 }
 
 ul li {
-    margin-bottom: 2pt;
+    margin-bottom: 1.2pt;
     color: #111111;
 }
 
@@ -120,7 +120,7 @@ strong {
 em {
     font-style: italic;
     color: #555555;
-    font-size: 9pt;
+    font-size: 8.2pt;
 }
 
 /* ── Links — NO underline anywhere ─────────────────── */

@@ -1,122 +1,71 @@
 # SHASHIKANT VISHWAKARMA
 
-Backend Engineer · Node.js · Distributed Systems · System Design  
-India · [shashikant.888.v@gmail.com](mailto:[EMAIL_ADDRESS]) · [+91 7398938588](tel:+917398938588) · [linkedin.com/in/shashikantvishwakarma404](https://www.linkedin.com/in/shashikantvishwakarma404)
-
----
+Backend Engineer · TypeScript / Node.js · Distributed Systems · Multi-Tenant SaaS · GenAI / LLM  
+India · [shashikant.888.v@gmail.com](mailto:shashikant.888.v@gmail.com) · [+91 7398938588](tel:+917398938588) · [linkedin.com/in/shashikantvishwakarma404](https://www.linkedin.com/in/shashikantvishwakarma404)
 
 ## Summary
 
-Backend Engineer with 3+ years of experience building scalable, distributed systems for high-growth product companies. Designed microservices architectures handling 150K+ users, 250K+ product records, and 100K+ asynchronous jobs per month. Strong expertise in Node.js, NestJS, system design, distributed task processing, caching strategies, and payment infrastructure. Experienced in end-to-end backend ownership — from architecture and development to deployment, monitoring, and production incident resolution.
-
----
+Backend Engineer with ~4 years of experience (since May 2023) architecting scalable distributed systems, multi-tenant SaaS platforms, and production LLM/AI integrations (150K+ users, 250K+ products, 100K+ jobs/mo). Skilled in TypeScript, Node.js, NestJS, Microservices, PostgreSQL/MongoDB/Redis, and Gemini/OpenAI tool-calling assistants, with end-to-end ownership from design and Jest testing to CI/CD & mentoring.
 
 ## Technical Skills
 
-**Languages:** JavaScript, TypeScript, SQL, C/C++, Java, Kotlin  
-**Backend:** Node.js, Express.js, NestJS, REST APIs, gRPC  
-**Architecture:** Microservices, Distributed Systems, Event-Driven Architecture, System Design  
-**Databases:** MongoDB, MySQL, PostgreSQL, Redis  
-**Messaging & Queues:** BullMQ, RabbitMQ, Apache Kafka  
-**Caching & Performance:** Redis Caching, Rate Limiting, Query Optimisation, Indexing  
-**DevOps & Infrastructure:** Docker, Linux/Ubuntu Server Administration, Nginx, PM2, CI/CD Basics, Environment Configuration  
-**Observability:** Winston Logging, Centralised Log Management, Error Monitoring, Health Checks, Alerting  
-**Payments & Integrations:** PayPal, Stripe, Razorpay, Firebase (FCM), WhatsApp Business API  
-**Dev Practices:** Git, GitHub, API Security, Transaction Management, Data Modelling  
-**Concepts:** Scalability, Concurrency, Async Processing, CAP Theorem, Load Balancing Basics
-
----
+**Languages & Backend:** TypeScript, JavaScript, SQL · Node.js, NestJS, Express.js, REST APIs, gRPC, WebSockets  
+**AI & LLM Systems:** Google Gemini API, OpenAI API, Function/Tool Calling, RAG, Structured Outputs, Voice & Text Assistants, Hinglish NLP  
+**Architecture & Security:** Microservices, Multi-Tenant SaaS, Distributed Systems, Event-Driven, System Design, Idempotency, RBAC, Rate Limiting  
+**Databases & Queues:** PostgreSQL, MongoDB, MySQL, Redis (Cache, Pub/Sub, Session), BullMQ, RabbitMQ, Kafka, Migrations  
+**DevOps, Testing & APIs:** Docker, Linux, Nginx, PM2, CI/CD, Jest (Unit/Integration), Winston, Git · PayPal, Stripe, Razorpay, FCM, WhatsApp
 
 ## Experience
 
-### Node.js Backend Developer — Electrovese Solutions Pvt. Ltd.
-*Sep 2024 – Present · Chandigarh, Uttar Pradesh*
+### Node.js Backend Developer — Electrovese Solutions Pvt. Ltd. *(Sep 2024 – Present · Chandigarh, UP)*
 
-- Designed and scaled microservices-based backend systems for ERP, on-demand services, and loyalty platforms.
-- Built high-performance REST APIs using Node.js and NestJS with optimised MongoDB and Redis.
-- Implemented distributed job queues (BullMQ) processing 100K+ async jobs/month with under 0.1% failure rate.
-- Integrated gRPC for low-latency inter-service communication achieving sub-50ms average latency.
-- Reduced database load by 40% via Redis caching, query optimisation, and selective field projection.
-- Built real-time notification systems (FCM + WhatsApp Business API) improving user engagement by 20%+.
-- Established centralised logging and monitoring using Winston, enabling proactive detection of 90%+ of critical issues before user impact.
-- Owned backend modules end-to-end: requirements, architecture, development, deployment, and post-release monitoring.
-- Participated in code reviews, technical discussions, and system design decisions across projects.
-- Implemented CI/CD pipelines for automated testing, deployment, health checks and alerting systems, reducing deployment time by 30% and system downtime by 20%.
-- API security best practices, including authentication, authorization, rate limiting, and data validation.
+- Architected multi-tenant microservices backends for ERP, on-demand, and loyalty platforms (Node.js, NestJS, MongoDB, PostgreSQL, Redis).
+- Built **Ezzy AI Copilot / LLM chat assistance**, BullMQ & RabbitMQ (100K+ jobs/mo, <0.1% failure), Redis Pub/Sub, and gRPC (<50ms).
+- Cut DB load by 40% via Redis caching, query optimisation, and field projection; enforced API security (auth, RBAC, rate limiting, validation).
+- Delivered real-time FCM & WhatsApp Business API notifications (+20% engagement) and Winston centralised monitoring (90%+ issues caught early).
+- Owned end-to-end delivery: PM discussions, mentoring FE/QA, Jest tests, DB migrations, multi-env CI/CD (-30% deploy, -20% downtime).
 
-### Backend Developer — McKinsol Consulting Inc.
-*May 2023 – Sep 2024 · Noida, Uttar Pradesh*
+### Backend Developer — McKinsol Consulting Inc. *(May 2023 – Sep 2024 · Noida, UP)*
 
-- Developed scalable backend services using Node.js, Express.js, MySQL, and MongoDB.
-- Designed database schemas and optimised queries, improving API response times by 25%.
-- Integrated recurring payment systems using PayPal (subscriptions and auto-debit).
-- Automated HR workflows reducing manual operations by 70%.
-- Contributed to SAP BTP CAP module integrations and cross-team technical discussions.
-
----
+- Built scalable backend services (Node.js, Express.js, MySQL, MongoDB); optimised schemas and queries for 25% faster API responses.
+- Pioneered an early **ChatGPT/OpenAI API LLM Assistant** for **iDMX** (SAP BTP Master Data Governance), enabling conversational data guidance.
+- Integrated PayPal recurring payments (subscriptions, auto-debit), automated HR workflows (-70% manual ops), and contributed to SAP BTP CAP.
 
 ## Projects
 
-### Dr. Morepen Home Care — Healthcare Microservices Platform
-*Electrovese Solutions Pvt. Ltd. · [🔗 drmorepenhome.com](https://www.drmorepenhome.com/)*
+### Ezupp ERP — Multi-Tenant Enterprise ERP Product · *Electrovese Solutions · [ezupp.com](https://ezupp.com/)*
 
-- Architected distributed backend handling 50K+ monthly home-care service sessions.
-- Designed microservices architecture with gRPC-based inter-service communication (sub-50ms latency), improving overall system throughput by ~30%.
-- Integrated Redis for caching and API rate limiting, reducing database load by 40% and improving API response times by 25%.
-- Built distributed task queue using BullMQ across multiple servers processing 100K+ async jobs/month (appointment confirmations, follow-ups) with under 0.1% failure rate.
-- Developed WhatsApp and FCM notification engine increasing appointment-to-visit rate by ~22%.
-- Optimised RESTful API endpoints with pagination, validation layers, and selective field projection, reducing average response size and time by ~45%.
-- Established robust error handling, centralised logging (Winston), and monitoring across all services.
+- Owned the entire backend for a modular multi-tenant SaaS ERP unifying Sales Fleet, Distributor Mgmt, Supply Chain, Loyalty, Digital Warranty, Smart CRM, HRMS, and WhatsApp Automation for enterprise clients.
+- Built microservices with Node.js, MongoDB, PostgreSQL, Redis (Caching & Pub/Sub), RabbitMQ, BullMQ, gRPC, **QPS** (per-order & cumulative salesman schemes), **interactive reports**, 50+ connectors, GST/UPI, and QR warranty (+68% activation).
+- Implemented Jest automated testing, DB migrations, multi-env CI/CD pipelines, and led technical planning with PMs while guiding FE and QA teams.
 
-### Ksheersagar ERP — Mobile and Admin ERP & Inventory Management System
-*Electrovese Solutions Pvt. Ltd. · [🔗 ksheersagar.com](https://ksheersagar.com/)*
+### Ezupp AI Assistant — Multilingual Voice & Tool-Calling ERP Copilot · *Electrovese Solutions · [ezupp.com](https://ezupp.com/)*
 
-- Developed backend modules for a mobile and admin ERP system including Leave Management, Production Planning, Order-to-Delivery (Making, Dispatch, Stock Management), and Purchase Orders.
-- Built payroll system integrating attendance, leave, penalties, and allowances with accuracy-focused validation.
-- Implemented notification routing with screen-level deep linking and added security layers across modules.
-- Stack: Node.js, Express.js, MongoDB, Redis, BullMQ.
+- Architected a dedicated **AI microservice** powered by the **Google Gemini API** and connected via **gRPC** to the Ezupp ERP backend, supporting **voice and text chat** in **Hinglish** for Indian field sales teams.
+- Implemented **structured function/tool calling & outputs** to fetch live, tenant- & RBAC-scoped ERP data—daily order counts, yesterday's punch timings, today's **PJP (Permanent Journey Plan)** visit schedule, and dealer/distributor partner details—backed by **Redis session memory**.
 
-### EAPL Loyalty and Dealer Management — Order/Loyalty Management System
-*Electrovese Solutions Pvt. Ltd. · [🔗 eaplworld.com](https://eaplworld.com/)*
+### Dr. Morepen Home Care — Healthcare Microservices Platform · *Electrovese · [drmorepenhome.com](https://www.drmorepenhome.com/)*
 
-- Built backend for a large-scale loyalty and dealer management ecosystem covering 150,000+ dealers and 250,000+ product records.
-- Designed scalable product tracking and digital warranty system integrated with SAP data via data verification pipelines.
-- Implemented attendance face-scan validation, travel tracking, and order management modules.
-- Built reward point engine and transactional workflows ensuring data consistency and calculation accuracy.
-- Used Redis caching and BullMQ for asynchronous reward calculations and notification delivery.
+- Architected distributed backend for 50K+ monthly sessions using gRPC microservices (<50ms latency, ~30% throughput), Redis caching & rate limiting (-40% DB load, +25% API speed), and multi-server BullMQ queues (100K+ jobs/mo, <0.1% failure).
+- Built WhatsApp & FCM notifications (+22% visit rate), Winston monitoring, and optimised REST APIs (~45% smaller/faster responses).
 
-### CREDAI Management Platform — Real Estate Association ERP/Social Platform
-*Electrovese Solutions Pvt. Ltd. · [🔗 credai.org](https://credai.org/home/)*
+### iDMX AI Assistant — LLM Chat Assistant for SAP BTP MDG · *McKinsol · [idmx.io](https://idmx.io/)*
 
-- Developed backend ERP for large-scale real estate association management across India.
-- Scale at working: 13,000+ Developers · 230 city chapters · 20 states
-- Designed modular architecture supporting multi-city and multi-chapter workflows.
-- Built role-based access control and scalable APIs for administrative operations.
-- Implemented notification routing and approval pipelines for a distributed user base.
-- Optimised MongoDB queries and indexing strategies for large dataset performance.
+- Built an early **LLM AI Chat Assistant** using the **ChatGPT API** for McKinsol's iDMX SAP BTP Master Data Governance platform (retail, e-commerce, CPG, manufacturing), enabling conversational navigation of iMDG workflows (Material, Article, Vendor, Customer, Finance) and approvals.
 
-### TOP / HR Portal — HR Portal and Project Management Platform
-*McKinsol Consulting Inc. · [🔗 timesofpeople.com](https://timesofpeople.com/)*
+### EAPL Loyalty & Dealer Management — Custom ERP & Loyalty Solution · *Electrovese · [eaplworld.com](https://eaplworld.com/)*
 
-- Enhanced HR Portal with Ticket Management, Project Management, and Allowance and Reimbursement modules.
-- Reduced HR team manual workload by 70% through workflow automation.
-- Stack: Node.js, Express.js, MySQL, Sequelize, REST APIs.
+- Built a custom ERP & loyalty backend for client requirements (150K+ dealers, 250K+ products) with SAP-verified digital warranty, product tracking, face-scan attendance, travel tracking, and Redis/BullMQ reward engine.
 
-### UP Harmony — Tourism & Event Management Platform
-*McKinsol Consulting Inc. · [🔗 upharmony.org](https://upharmony.org/)*
+### Ksheersagar ERP *(Electrovese · [ksheersagar.com](https://ksheersagar.com/))* & CREDAI Platform *(Electrovese · [credai.org](https://credai.org/home/))*
 
-- Developed backend for a public event management platform with real-time event listings, ticket purchasing, and donation/membership modules.
-- Integrated PayPal for domestic and international payments including recurring auto-debit memberships.
-- Stack: Node.js, Express.js, MySQL, Sequelize, REST APIs.
+- **Ksheersagar ERP:** Leave, Production Planning, Order-to-Delivery, Purchase Orders, Payroll, deep-link notifications & security *(Node.js, Express.js, MongoDB, Redis, BullMQ)*.
+- **CREDAI:** Multi-city/chapter ERP supporting 13,000+ Developers, 230 chapters & 20 states with RBAC, approvals, and indexed MongoDB queries.
 
----
+### TOP / HR Portal *(McKinsol · [timesofpeople.com](https://timesofpeople.com/))* & UP Harmony *(McKinsol · [upharmony.org](https://upharmony.org/))*
+
+- **TOP / HR Portal:** Ticket, Project & Allowance modules (-70% HR manual work). **UP Harmony:** Events, ticketing, donations & PayPal auto-debit *(Node.js, Express.js, MySQL, Sequelize)*.
 
 ## Education
 
-**Bachelor of Computer Applications (BCA)**  
-Kashi Institute of Technology · Varanasi, Uttar Pradesh · 2023  
-IT Cell Head · College Sports Committee (2023)
-
-**Android App Development Training**  
-Internshala Trainings · 2023 · [🔗 Certificate Link](https://trainings.internshala.com/view_certificate/3EE2E480-4343-0306-B7CC-1119712037FE/B5095648-FAF3-D6E7-C9AD-5A4AD9EC581A/)  
-8-week certified training covering Android basics, Kotlin programming, and project implementation.
+- **Bachelor of Computer Applications (BCA)** — Kashi Institute of Technology, Varanasi, UP *(2023)* · IT Cell Head, College Sports Committee
