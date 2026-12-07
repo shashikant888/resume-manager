@@ -17,7 +17,7 @@ Backend Engineer with ~4 years of experience (since May 2023) architecting scala
 
 ## Experience
 
-### Node.js Backend Developer — Electrovese Solutions Pvt. Ltd. *(Sep 2024 – Present · Chandigarh, UP)*
+### Node.js Backend Developer — Electrovese Solutions Pvt. Ltd. *(Sep 2024 – Present · Chandigarh)*
 
 - Architected multi-tenant microservices backends for ERP, on-demand, and loyalty platforms (Node.js, NestJS, MongoDB, PostgreSQL, Redis).
 - Built **Ezzy AI Copilot / LLM chat assistance**, BullMQ & RabbitMQ (100K+ jobs/mo, <0.1% failure), Redis Pub/Sub, and gRPC (<50ms).
