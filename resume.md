@@ -5,7 +5,7 @@ India · [shashikant.888.v@gmail.com](mailto:shashikant.888.v@gmail.com) · [+91
 
 ## Summary
 
-Backend Engineer with ~4 years of experience (since May 2023) architecting scalable distributed systems, multi-tenant SaaS platforms, and production LLM/AI integrations (150K+ users, 250K+ products, 100K+ jobs/mo). Skilled in TypeScript, Node.js, NestJS, Microservices, PostgreSQL/MongoDB/Redis, and Gemini/OpenAI tool-calling assistants, with end-to-end ownership from design and Jest testing to CI/CD & mentoring.
+Backend Engineer with ~4 years of experience architecting scalable distributed systems, multi-tenant SaaS platforms, and production LLM/AI integrations (150K+ users, 250K+ products, 100K+ jobs/mo). Skilled in TypeScript, Node.js, NestJS, Microservices, PostgreSQL/MongoDB/Redis, and Gemini/OpenAI tool-calling assistants, with end-to-end ownership from design and Jest testing to CI/CD & mentoring.
 
 ## Technical Skills
 
@@ -43,6 +43,11 @@ Backend Engineer with ~4 years of experience (since May 2023) architecting scala
 
 - Architected a dedicated **AI microservice** powered by the **Google Gemini API** and connected via **gRPC** to the Ezupp ERP backend, supporting **voice and text chat** in **Hinglish** for Indian field sales teams.
 - Implemented **structured function/tool calling & outputs** to fetch live, tenant- & RBAC-scoped ERP data—daily order counts, yesterday's punch timings, today's **PJP (Permanent Journey Plan)** visit schedule, and dealer/distributor partner details—backed by **Redis session memory**.
+
+### Apps4Event — White-Label Event Management Platform & Admin CMS · *Electrovese Solutions · [apps4event.com](https://apps4event.com/)*
+
+- Built backend & self-serve admin CMS for a multi-event white-label platform powering **50+ flagship events** and **50,000+ attendees** (Bharat Tex 8K+, India Fashion Forum 5K+, CREDAI Natcon/Youthcon) with 24–48h rapid deployment.
+- Engineered QR check-in, instant badge printing, session tracking, 1-to-1 networking, live polls/Q&A, sponsor lead capture, omnichannel comms (Push, Email, WhatsApp, SMS), and real-time analytics with CSV/Excel exports.
 
 ### Dr. Morepen Home Care — Healthcare Microservices Platform · *Electrovese · [drmorepenhome.com](https://www.drmorepenhome.com/)*
 

@@ -1,7 +1,7 @@
 /* ── Page Setup ─────────────────────────────────────── */
 @page {
     size: A4;
-    margin: 8mm 10.5mm 8mm 10.5mm;
+    margin: 7mm 10mm 7mm 10mm;
 }
 
 * {
@@ -13,8 +13,8 @@
 /* ── Base Typography ────────────────────────────────── */
 body {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 8.3pt;
-    line-height: 1.2;
+    font-size: 7.85pt;
+    line-height: 1.14;
     color: #111111;
     background: #ffffff;
     margin: 0;
@@ -49,22 +49,22 @@ h1+p {
 /* ── Section Headings / H2 ──────────────────────────── */
 h2 {
     font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 8.8pt;
+    font-size: 8.6pt;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: #111111;
-    margin: 4.5pt 0 2pt 0;
-    padding-bottom: 1.5pt;
+    margin: 4pt 0 1.8pt 0;
+    padding-bottom: 1pt;
     border-bottom: 1px solid #111111;
 }
 
 /* ── Job Title / Project Title / H3 ────────────────── */
 h3 {
-    font-size: 8.5pt;
+    font-size: 8.3pt;
     font-weight: 700;
     color: #111111;
-    margin: 3.5pt 0 1pt 0;
+    margin: 2.8pt 0 1pt 0;
 }
 
 /* ── Company / Subtitle / H4 ──────────────────────────── */
@@ -96,7 +96,7 @@ ul {
 }
 
 ul li {
-    margin-bottom: 1.2pt;
+    margin-bottom: 0.8pt;
     color: #111111;
 }
 
